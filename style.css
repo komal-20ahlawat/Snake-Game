@@ -50,16 +50,22 @@ section {
 section .Nav-Bar {
     width: 100%;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    gap: 500px;
+    gap: 16px;
+    flex-wrap: wrap;
 }
-
 .info {
     padding: var(--space-sm) var(--space-md);
     border: 1px solid var(--border-color);
     border-radius: var(--border-radius-lg);
 }
+
+.info h3 {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
 .board {
     border: 1px solid var(--border-color);
     flex-grow: 1;
@@ -70,11 +76,10 @@ section .Nav-Bar {
 }
 
 .block {
-    width: 50px;
-    height: 50px;
+    width: 100%;
+    height: 100%;
     border: 1px solid var(--border-color);
     border-radius: 50%;
-
 }
 
 .fill {
@@ -148,5 +153,27 @@ section .Nav-Bar {
 @media (max-width: 768px) {
     .mobile-controls {
         display: flex;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .Nav-Bar {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .info {
+        padding: 6px 10px;
+    }
+
+    .board {
+        max-height: 80vw;
     }
 }
