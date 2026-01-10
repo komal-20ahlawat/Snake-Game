@@ -28,9 +28,6 @@ html , body {
     --border-radius-xl:32px;
     --border-radius-2xl:40px;
     --border-radius-3xl:48px;
-
-
-
 }
 html {
     background-color: var(--bg-primary-color);
@@ -149,7 +146,6 @@ section .Nav-Bar {
     cursor: pointer;
 }
 
-/* Show controls only on small screens */
 @media (max-width: 768px) {
     .mobile-controls {
         display: flex;
@@ -176,4 +172,66 @@ section .Nav-Bar {
     .board {
         max-height: 80vw;
     }
+}
+
+
+
+.modal .start-game .snake-logo {
+    font-size: 60px; 
+    margin-bottom: var(--space-md);
+    animation: bounce 1s infinite;
+}
+
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.modal .start-game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-lg);
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    padding: var(--space-3xl);
+    border-radius: var(--border-radius-2xl);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    text-align: center;
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.modal .start-game h3 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.btn-start {
+    padding: var(--space-md) var(--space-2xl);
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: var(--border-radius-xl);
+    background: #ffcc00;
+    color: #0c0c0c;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-start:hover {
+    transform: scale(1.1);
+    background: #ffd633;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+@keyframes fadeIn {
+    0% {opacity: 0; transform: translateY(-20px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
+
+.modal {
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
 }

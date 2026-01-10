@@ -14,7 +14,6 @@ const timeElement = document.querySelector("#time");
 const cols = Math.floor(board.clientWidth / blockWidth);
 const rows = Math.floor(board.clientHeight / blockHeight);
 
-
 let highScore = localStorage.getItem("highScore") || (1)
 // let highScore = 0
 let score = 0
@@ -31,7 +30,7 @@ let snake = [{x:1,y:3},{x:1,y:4},{x:1,y:5}]
 let direction = 'down'
 
 for (let row = 0; row<rows;row++) {
-    for (let col=0;col<cols;col++){
+        for (let col=0;col<cols;col++){
         const block = document.createElement('div');
         block.classList.add("block");
         board.appendChild(block);
